@@ -58,6 +58,10 @@ Share passwords are stored in **Windows Credential Manager** (service `DriveMapp
 
 If the `keyring` package is missing the app warns you and falls back to plain text rather than losing your passwords - run `pip install keyring`. Still, treat `network_vault.json` as private and never commit it (it is in `.gitignore`).
 
+## Privacy
+
+The program sends nothing to us. What it stores on your computer, and where data goes when you set up alerts, servers or syncs: [PRIVACY.md](PRIVACY.md).
+
 ## Contributing
 
 Bug reports, ideas and pull requests are welcome - see [CONTRIBUTING.md](CONTRIBUTING.md). Look for issues labelled `good first issue`.
