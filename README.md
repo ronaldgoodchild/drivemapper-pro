@@ -42,6 +42,8 @@ pip install -r requirements.txt
 python drivemapper_pro.py
 ```
 
+Use `python drivemapper_pro.py --version` to print the version and exit without opening the GUI or accessing the network vault.
+
 Prefer a ready-to-run program? Grab the `.exe` from the [Releases](../../releases) page.
 
 On first run the app creates `network_vault.json` (your saved drives), `sync_profiles.json` and `drive_events.log` in the folder you launch it from. See `network_vault.example.json` for the format.

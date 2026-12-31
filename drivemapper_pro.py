@@ -1,8 +1,16 @@
+import sys
+
+VERSION = "6.0"
+
+if __name__ == "__main__" and sys.argv[1:] == ["--version"]:
+    print(f"DriveMapper Pro v{VERSION}")
+    sys.exit(0)
+
 import tkinter as tk
 import customtkinter as ctk
 from tkinter import messagebox, filedialog, ttk
 import win32wnet, win32netcon, win32api, win32file, winreg, win32gui, win32con
-import json, os, sys, subprocess, string, threading, time, datetime, socket
+import json, os, subprocess, string, threading, time, datetime, socket
 from collections import defaultdict
 
 try:
@@ -18,7 +26,7 @@ LOG_FILE = "drive_events.log"
 class DrivePro(ctk.CTk):
     def __init__(self):
         super().__init__()
-        self.title("DriveMapper Pro v6.0 | Full Sync Manager")
+        self.title(f"DriveMapper Pro v{VERSION} | Full Sync Manager")
         self.geometry("1200x800")
         
         ctk.set_appearance_mode("System")
@@ -163,7 +171,7 @@ class DrivePro(ctk.CTk):
         txt.pack(padx=20, pady=20)
         
         guide = (
-            "DRIVEPRO v6.0 MASTER DOCUMENTATION\n"
+            f"DRIVEPRO v{VERSION} MASTER DOCUMENTATION\n"
             "===========================================================\n\n"
             "NEW IN v6.0: FULL SYNC MANAGER\n"
             "   - 🔄 Bidirectional sync between ANY locations\n"
@@ -266,7 +274,7 @@ class DrivePro(ctk.CTk):
         # Header
         self.header = ctk.CTkFrame(self)
         self.header.grid(row=0, column=0, padx=10, pady=5, sticky="ew")
-        ctk.CTkLabel(self.header, text="DriveMapper Pro v6.0", font=("Arial", 18, "bold")).pack(side="left", padx=20)
+        ctk.CTkLabel(self.header, text=f"DriveMapper Pro v{VERSION}", font=("Arial", 18, "bold")).pack(side="left", padx=20)
         
         # Header buttons
         ctk.CTkButton(self.header, text="❌ Exit", width=70, command=self.exit_app).pack(side="right", padx=5)
